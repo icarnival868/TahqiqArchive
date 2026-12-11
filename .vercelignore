@@ -1,0 +1,12 @@
+# Vercel needs the source, not local credentials or build output.
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+build/
+.vercel/
+*.log
+tsconfig.tsbuildinfo
+/public/downloads/
